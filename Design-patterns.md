@@ -23,7 +23,7 @@ class Singleton {
 }
 ```
 
-# Prototype
+# prototype
 
 Copying from an another existing object rather than creating a new instance.
 When object creation is time consuming, and costly operation, so we create objects with the existing object itself.
