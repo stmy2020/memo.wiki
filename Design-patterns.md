@@ -22,3 +22,5 @@ class Singleton {
     }
 }
 ```
+
+# Prototype
