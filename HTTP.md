@@ -18,5 +18,7 @@ https://cheapsslsecurity.com/p/http2-vs-http1/
 * binary protocol
 
 # http3 (2019)
-* based on UDP
-* 
+* based on UDP (connectionless)
+* over QUIC
+  * user QUIC connection ID (network is different, but the connection ID is the same)
+  * It is quick when network is changed (designed for mobile)
