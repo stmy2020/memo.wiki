@@ -1,6 +1,7 @@
 https://www.youtube.com/watch?v=a-sBfyiXysI
+https://cheapsslsecurity.com/p/http2-vs-http1/
 
-# http1
+# http1 (1996)
 * single request/response for every TCP connection (blocking)
 * status codes to indicate successful requests and transmission errors.
 * headers for requests and response (GET, POST... Method, HEAD)
@@ -12,5 +13,10 @@ https://www.youtube.com/watch?v=a-sBfyiXysI
 
 
 # http2 (2015)
+* server push
+* introduces concept of multiplexing (streams), multiple independent requests and responses over a single TCP, resolve head-of-line blocking.
+* binary protocol
 
-# http3
+# http3 (2019)
+* based on UDP
+* 
